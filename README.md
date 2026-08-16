@@ -244,21 +244,6 @@ Os mesmos resultados são acrescentados ao `alerts.log`. Esse arquivo não é ap
 - cálculo de baseline por horário;
 - enriquecimento com fontes de Threat Intelligence.
 
-## Publicação no GitHub
-
-Antes da publicação, confira se os arquivos de exemplo não contêm dados reais. Em seguida:
-
-```bash
-git init
-git add .
-git commit -m "feat: add Blue Sentinel Linux Security Monitor"
-git branch -M main
-git remote add origin URL_DO_REPOSITORIO
-git push -u origin main
-```
-
-O `.gitignore` evita o envio dos relatórios gerados durante análises locais.
-
 ## Uso responsável
 
 O projeto foi criado para estudos, laboratórios autorizados e monitoramento defensivo. Analise apenas sistemas e dados para os quais você possui autorização.
