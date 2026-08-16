@@ -1,0 +1,10 @@
+# Relatorios gerados durante as analises
+reports/*.txt
+
+# Arquivos temporarios e configuracoes locais
+*.tmp
+.DS_Store
+.idea/
+.vscode/
+# Arquivos temporarios do Vim
+*.swp

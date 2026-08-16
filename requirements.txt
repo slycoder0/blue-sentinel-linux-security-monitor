@@ -1,0 +1,2 @@
+# O projeto nao utiliza pacotes Python nem dependencias via pip.
+# Requisitos de execucao: Bash 4+, awk/mawk e utilitarios padrao do Linux.
